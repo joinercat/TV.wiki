@@ -4,5 +4,5 @@ Welcome to the TV wiki!
 | ------------ | ------------ |
 | Content Cell | Content Cell |
 
-> [!NOTE]
+> [!IMPORTANT]
 > Useful information that users should know, even when skimming content.
